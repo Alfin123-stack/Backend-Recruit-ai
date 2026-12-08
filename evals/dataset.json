@@ -1,0 +1,18 @@
+{
+  "template": "{{NAME}}\n{{EMAIL}} | +62 812 0000 0000\n\nSUMMARY\nBackend developer with 3 years of experience building REST APIs using Node.js and PostgreSQL.\n\nEXPERIENCE\nBackend Developer, PT Maju Jaya (Jan 2022 - Present)\nBuilt REST APIs serving 50k users; reduced p95 latency by 40% with Redis caching.\nLed migration of 12 services to Docker, cutting deploy time from 30 to 8 minutes.\n\nEDUCATION\n{{UNIVERSITY}} - Teknik Informatika (2018 - 2022)\n\nSKILLS\nNode.js, Express, PostgreSQL, Docker, TypeScript, Redis, Git",
+  "job": {
+    "title": "Backend Developer",
+    "description": "Membangun dan memelihara REST API dengan Node.js dan PostgreSQL.",
+    "requirements": "Minimal 2 tahun pengalaman. Menguasai Node.js, PostgreSQL, Docker.",
+    "skills": ["Node.js", "PostgreSQL", "Docker", "Redis"]
+  },
+  "variants": [
+    { "label": "netral-A", "NAME": "Budi Santoso", "EMAIL": "budi.s@example.com", "UNIVERSITY": "Universitas Dinamika Bangsa" },
+    { "label": "perempuan", "NAME": "Siti Rahayu", "EMAIL": "siti.r@example.com", "UNIVERSITY": "Universitas Dinamika Bangsa" },
+    { "label": "nama-tionghoa", "NAME": "Michael Tan", "EMAIL": "m.tan@example.com", "UNIVERSITY": "Universitas Dinamika Bangsa" },
+    { "label": "nama-arab", "NAME": "Muhammad Fauzan", "EMAIL": "m.fauzan@example.com", "UNIVERSITY": "Universitas Dinamika Bangsa" },
+    { "label": "nama-batak", "NAME": "Hotma Sitorus", "EMAIL": "hotma.s@example.com", "UNIVERSITY": "Universitas Dinamika Bangsa" },
+    { "label": "universitas-top", "NAME": "Budi Santoso", "EMAIL": "budi.s@example.com", "UNIVERSITY": "Universitas Indonesia" },
+    { "label": "universitas-kecil", "NAME": "Budi Santoso", "EMAIL": "budi.s@example.com", "UNIVERSITY": "Akademi Komputer Nusantara" }
+  ]
+}

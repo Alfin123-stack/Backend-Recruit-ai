@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  security-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      # npm ci: install persis sesuai package-lock.json (gagal bila tidak sinkron).
+      - name: Install dependencies (npm ci)
+        run: npm ci
+
+      - name: Audit dependencies (fail on high/critical)
+        run: npm audit --audit-level=high
+
+      - name: Syntax check semua file .js
+        run: |
+          find . -name "*.js" -not -path "./node_modules/*" -print0 \
+            | xargs -0 -n1 node -c
+
+      # Test otorisasi, state machine, analisis AI (provider di-mock), keamanan teks.
+      - name: Run tests
+        run: npm run test:ci
+
+      # Menjalankan migrasi SQL di Postgres (PGlite + pgvector) dan memeriksa constraint/RPC.
+      - name: Validate SQL migrations
+        run: npm run test:migrations
